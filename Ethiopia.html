@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>visit Ethiopia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --tigray-color: #8B4513;
+            --amhara-color: #4169E1;
+            --oromia-color: #228B22;
+            --somali-color: #9370DB;
+            --snnpr-color: #FF6347;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+        }
+        .hero-section:hover
+        {
+            color:blue;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('images/ethiopiflag.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            margin-bottom: 40px;
+        }
+        .region-card {
+            transition: all 0.5s ease;
+            margin-bottom: 30px;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .region-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        .tigray-card {
+            border-top: 5px solid var(--tigray-color);
+        }
+        .amhara-card {
+            border-top: 5px solid var(--amhara-color);
+        }
+        .oromia-card {
+            border-top: 5px solid var(--oromia-color);
+        }
+        .somali-card {
+            border-top: 5px solid var(--somali-color);
+        }
+        .snnpr-card {
+            border-top: 5px solid var(--snnpr-color);
+        }
+        .culture-tab img {
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        .contact-info {
+            background-color: #343a40;
+            color: white;
+            padding: 50px 0;
+            margin-top: 50px;
+        }
+        .social-icon {
+            font-size: 24px;
+            margin: 0 10px;
+            color: white;
+            transition: all 0.3s;
+        }
+        .social-icon:hover {
+            transform: scale(1.2);
+            padding:10px;
+        }
+    </style>
+    
+</head>
+<body>
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-4">Visit Ethiopia</h1>
+            <p class="lead">Discover the unique traditions of regions</p>
+        </div>
+    </section>
+    <section class="container mb-5">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card region-card tigray-card h-100">
+                    <img src="images/landscape tigray.jpg" class="card-img-top" alt="Tigray Landscape">
+                    <div class="card-body">
+                        <h3 class="card-title text-brown">Tigray</h3>
+                        <p class="text-muted"><i class="fas fa-city me-2"></i>Capital: Mekelle</p>
+                        
+                        <ul class="nav nav-tabs mb-3" id="tigrayTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="tigray-culture-tab" data-bs-toggle="tab" data-bs-target="#tigray-culture" type="button">
+                                    Culture
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="tigray-history-tab" data-bs-toggle="tab" data-bs-target="#tigray-history" type="button">
+                                    History
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="tigrayTabContent">
+                            <div class="tab-pane fade show active" id="tigray-culture" role="tabpanel">
+                                <div class="culture-tab text-center">
+                                    <img src="images/thilotigray.jpeg" alt="Tigrayan Food" class="img-fluid">
+                                    <h6>Tihlo & Zigini</h6>
+                                    <p>Traditional barley-based dish with spicy stew</p>
+                                    
+                                    <img src="images/dance tigray.jpeg" alt="Tigrayan Dance" class="img-fluid">
+                                    <h6>Akkil Dance</h6>
+                                    <p>Shoulder-shaking traditional dance</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="tigray-history" role="tabpanel">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Axum Obelisks (UNESCO Site)
+                                        These monolithic stelae, some reaching over 30 meters, are iconic symbols of the ancient Aksumite Kingdom's power and architectural prowess. Carved from single pieces of granite, they served as markers for royal tombs and were intricately decorated to resemble multi-story buildings. As a UNESCO World Heritage site, they represent a significant chapter in human history and a testament to early African civilization.
+                                    </li>
+                                    <li class="list-group-item">Debre Damo Monastery
+                                        Perched precariously on a remote mountain plateau, Debre Damo is one of Ethiopia's oldest and most revered monasteries, founded in the 6th century. Its isolation is legendary, accessible only by climbing a 15-meter rope, and women are traditionally not permitted to enter. Within its ancient walls, a wealth of religious artifacts, manuscripts, and frescoes are preserved, offering a unique glimpse into centuries of Ethiopian Christian tradition.
+                                    </li>
+                                    <li class="list-group-item">Yeha Temple
+                                        Dating back to the 5th century BCE, the Temple of Yeha is considered the oldest standing structure in Ethiopia, offering a profound insight into pre-Aksumite civilization. Built in a distinct South Arabian style, its impressive masonry suggests early cultural and trade connections between the two regions. This ancient ruin is a crucial archaeological site, hinting at the sophisticated societies that predated the rise of the Aksumite Empire.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card region-card amhara-card h-100">
+                    <img src="images/amharalandscape.jpeg" class="card-img-top" alt="Amhara Landscape">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">Amhara</h3>
+                        <p class="text-muted"><i class="fas fa-city me-2"></i>Capital: Bahir Dar</p>
+                        
+                        <ul class="nav nav-tabs mb-3" id="amharaTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="amhara-culture-tab" data-bs-toggle="tab" data-bs-target="#amhara-culture" type="button">
+                                    Culture
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="amhara-history-tab" data-bs-toggle="tab" data-bs-target="#amhara-history" type="button">
+                                    History
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="amharaTabContent">
+                            <div class="tab-pane fade show active" id="amhara-culture" role="tabpanel">
+                                <div class="culture-tab text-center">
+                                    <img src="images/dorowet.jpeg" alt="Amhara Food" class="img-fluid">
+                                    <h6>Doro Wat & Tibs</h6>
+                                    <p>dishes of amhara </p>
+                                    
+                                    <img src="images/traditionalamhara.jpeg" alt="Amhara Dance" class="img-fluid">
+                                    <h6>Eskista Dance</h6>
+                                    <p>Famous shoulder dance</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="amhara-history" role="tabpanel">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Lalibela Rock Churches (UNESCO)
+                                        Carved entirely out of living rock in the 12th century, these eleven monolithic churches are an astonishing feat of engineering and devotion, truly a "New Jerusalem." Each church, unique in its design, is an active place of worship and pilgrimage, maintaining centuries-old rituals and traditions. As a UNESCO World Heritage site, they stand as an unparalleled testament to medieval Ethiopian religious architecture and faith
+                                    </li>
+                                    <li class="list-group-item">Gondar Castles
+                                        Gondar Castles (Fasil Ghebbi - UNESCO):
+Within the royal enclosure of Fasil Ghebbi, the "Camelot of Africa," stand magnificent stone castles and palaces built by a succession of Ethiopian emperors from the 17th century onwards. These grand structures showcase a unique architectural style, blending local traditions with influences from India, Portugal, and the Middle East. The site, also a UNESCO World Heritage, vividly portrays the power and sophistication of the Ethiopian Empire during its Gondarine period
+                                    </li>
+                                    <li class="list-group-item">Lake Tana Monasteries
+                                        Dotting the islands and peninsulas of Lake Tana, Ethiopia's largest lake, are ancient monasteries dating back as early as the 13th century. These secluded sanctuaries are treasure troves of Ethiopian Orthodox Christian art, housing magnificent murals, illuminated manuscripts, and ancient relics. Accessible by boat, these tranquil monasteries offer a profound spiritual journey and a glimpse into centuries of vibrant religious artistry.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card region-card oromia-card h-100">
+                    <img src="images/images oromia.jpeg" class="card-img-top" alt="Oromia Landscape">
+                    <div class="card-body">
+                        <h3 class="card-title text-success">Oromia</h3>
+                        <p class="text-muted"><i class="fas fa-city me-2"></i>Capital: Finfinne</p>
+                        
+                        <ul class="nav nav-tabs mb-3" id="oromiaTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="oromia-culture-tab" data-bs-toggle="tab" data-bs-target="#oromia-culture" type="button">
+                                    Culture
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="oromia-history-tab" data-bs-toggle="tab" data-bs-target="#oromia-history" type="button">
+                                    History
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="oromiaTabContent">
+                            <div class="tab-pane fade show active" id="oromia-culture" role="tabpanel">
+                                <div class="culture-tab text-center">
+                                    <img src="images/bunna.jpeg" alt="Oromo Food" class="img-fluid">
+                                    <h6>Chumbo & Buna Qalaa</h6>
+                                    <p>Traditional porridge and coffee</p>
+                                    
+                                    <img src="images/oromodance.jpeg" alt="Oromo Dance" class="img-fluid">
+                                    <h6>Oromo Dance</h6>
+                                    <p>Energetic group dances</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="oromia-history" role="tabpanel">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Adadi Maryam Church
+                                        Located south of Addis Ababa, Adadi Maryam is one of Ethiopia's lesser-known but equally captivating rock-hewn churches, believed to have been carved in the 12th century. Though simpler in design than those in Lalibela, its monolithic structure and ancient frescoes offer a profound sense of history and spiritual devotion. The church provides an intimate glimpse into Ethiopia's rich tradition of rock-cut architecture
+                                    </li>
+                                    <li class="list-group-item">Bale Mountains
+                                        This stunning national park in southeastern Ethiopia is a biodiversity hotspot, home to a remarkable array of endemic wildlife, including the critically endangered Ethiopian wolf and mountain nyala. Its diverse landscapes range from vast Afroalpine moorlands and dense forests to volcanic peaks and glacial lakes. A paradise for hikers and nature enthusiasts, Bale Mountains offers breathtaking scenery and unparalleled wildlife viewing opportunities.
+                                    </li>
+                                    <li class="list-group-item">Awash National Park
+                                        Situated in the Rift Valley, Awash National Park offers a dramatic and diverse landscape of volcanic formations, hot springs, and vast savannas traversed by the Awash River. It is a vital habitat for a wide variety of wildlife, including Beisa oryx, gazelles, baboons, and numerous bird species, with the river supporting crocodiles and hippos. The park provides an excellent opportunity for wildlife viewing and experiencing the unique geology of the Ethiopian Rift Valley
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6">
+                <div class="card region-card somali-card h-100">
+                    <img src="images/somali2 images.jpeg" class="card-img-top" alt="Somali Landscape">
+                    <div class="card-body">
+                        <h3 class="card-title" style="color: #9370DB;">Somali</h3>
+                        <p class="text-muted"><i class="fas fa-city me-2"></i>Capital: Jijiga</p>
+                        
+                        <ul class="nav nav-tabs mb-3" id="somaliTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="somali-culture-tab" data-bs-toggle="tab" data-bs-target="#somali-culture" type="button">
+                                    Culture
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="somali-history-tab" data-bs-toggle="tab" data-bs-target="#somali-history" type="button">
+                                    History
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="somaliTabContent">
+                            <div class="tab-pane fade show active" id="somali-culture" role="tabpanel">
+                                <div class="culture-tab text-center">
+                                    <img src="images/somalifood.jpeg" alt="Somali Food" class="img-fluid">
+                                    <h6>Canjeero & Hilib Ari</h6>
+                                    <p>Traditional flatbread and grilled goat</p>
+                                    
+                                    <img src="images/somalidance.jpeg" alt="Somali Dance" class="img-fluid">
+                                    <h6>Dhaanto Dance</h6>
+                                    <p>Fast-paced nomadic dance</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="somali-history" role="tabpanel">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Ogaden Desert Vast and arid
+                                         the Ogaden Desert covers much of southeastern Ethiopia, characterized by its semi-desert scrubland, acacia woodlands, and seasonal rivers. This region is historically significant, marked by the nomadic traditions of its Somali inhabitants and its strategic importance. Though challenging, its unique beauty and sparse population offer a sense of profound wilderness.</li>
+                                    <li class="list-group-item">Harar Jugol (nearby)
+                                        Just a short distance from the Ogaden's edge lies Harar Jugol, a UNESCO World Heritage site and a walled city renowned for its labyrinthine alleyways and vibrant culture. As the fourth holiest city in Islam, it boasts over 90 mosques and numerous shrines, alongside its famous hyena feeding ceremony at night. Harar is a living museum, brimming with history, unique architecture, and a bustling daily life that feels suspended in time.
+                                    </li>
+                                    <li class="list-group-item">Cultural Museum in Jijiga
+                                        The Cultural Museum in Jijiga offers an insightful window into the rich heritage and traditions of the Somali people who primarily inhabit the Somali Region of Ethiopia. Through a collection of artifacts, traditional clothing, tools, and historical exhibits, it showcases their nomadic lifestyle, social customs, and artistic expressions. This museum plays a vital role in preserving and presenting the unique cultural identity of the region.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6">
+                <div class="card region-card snnpr-card h-100">
+                    <img src="images/omoriftvalley.jpeg" class="card-img-top" alt="SNNPR Landscape">
+                    <div class="card-body">
+                        <h3 class="card-title text-danger">SNNPR</h3>
+                        <p class="text-muted"><i class="fas fa-city me-2"></i>Capital: Hawassa</p>
+                        
+                        <ul class="nav nav-tabs mb-3" id="snnprTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="snnpr-culture-tab" data-bs-toggle="tab" data-bs-target="#snnpr-culture" type="button">
+                                    Culture
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="snnpr-history-tab" data-bs-toggle="tab" data-bs-target="#snnpr-history" type="button">
+                                    History
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="snnprTabContent">
+                            <div class="tab-pane fade show active" id="snnpr-culture" role="tabpanel">
+                                <div class="culture-tab text-center">
+                                    <img src="images/kitfo.jpeg" alt="SNNPR Food" class="img-fluid">
+                                    <h6>Kocho & Kitfo</h6>
+                                    <p>Enset-based dishes and spiced meat</p>
+                                    
+                                    <img src="images/danceSNNPR.jpeg" alt="SNNPR Dance" class="img-fluid">
+                                    <h6>Donga Dance</h6>
+                                    <p>Traditional stick fighting dance</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="snnpr-history" role="tabpanel">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Konso Cultural Landscape
+                                        In southern Ethiopia, the Konso Cultural Landscape is a UNESCO World Heritage site renowned for its ancient terraced hillsides and fortified settlements that demonstrate an exceptional adaptation to a dry environment. The Konso people have cultivated this unique landscape for over 400 years, preserving an intricate system of drystone walls and traditional wooden statues called waga. This living cultural heritage reflects a sophisticated and sustainable community organization.
+                                    </li>
+                                    <li class="list-group-item">Dorze Village High in the Gughe Mountains of southern Ethiopia, the Dorze people are famous for their distinctive, towering beehive-shaped houses woven from bamboo and other natural materials, which can last for decades. Their intricate weaving skills are also evident in their vibrant cotton textiles, which are highly prized. A visit to a Dorze village offers a fascinating glimpse into their unique architecture, craftsmanship, and communal way of life.</li>
+                                    <li class="list-group-item">Rift Valley Lakes Stretching across Ethiopia, the chain of Rift Valley Lakes includes a series of freshwater and alkaline bodies of water, each with its own unique ecosystem and appeal. These lakes are vital habitats for diverse birdlife, including flamingos, pelicans, and various migratory species, making them a birdwatcher's paradise. Surrounded by stunning scenery and volcanic landscapes, they also offer opportunities for boating, fishing, and relaxation.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-info">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h2 class="mb-4">Contact</h2>
+                    <p><i class="fas fa-map-marker-alt me-3"></i> lideta,Addis Ababa, Ethiopia</p>
+                    <p><i class="fas fa-phone me-3"></i> +251 939754592</p>
+                     <p><i class="fas fa-phone me-3"></i> +251 921320615</p>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Send Us a Message</h2>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email">
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-select">
+                                <option selected>Select Region</option>
+                                <option>Tigray</option>
+                                <option>Amhara</option>
+                                <option>Oromia</option>
+                                <option>Somali</option>
+                                <option>SNNPR</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-light">Send Message</button>
+                    </form>
+                    
+                    <div class="mt-4 text-center">
+                        <h5>Follow Us</h5>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="@Dave_tm36" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="@dawit_Qen" class="social-icon"><i class="fab fa-telegram"></i></a>
+                        <a href="" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
